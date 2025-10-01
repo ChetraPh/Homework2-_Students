@@ -1,0 +1,22 @@
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.exe.config
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.exe
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.pdb
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.AssemblyReference.cache
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.Main.resources
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.Properties.Resources.resources
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.GenerateResource.cache
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.CoreCompileInputs.cache
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.exe
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.pdb
+D:\BBU\Third 1st Semester\ClientServer Application Developmen\Project\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.exe.config
+D:\repos\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.exe.config
+D:\repos\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.exe
+D:\repos\StudentSystem2\StudentSystem2\bin\Debug\StudentSystem2.pdb
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.AssemblyReference.cache
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.exe.config
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.Main.resources
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.Properties.Resources.resources
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.GenerateResource.cache
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.csproj.CoreCompileInputs.cache
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.exe
+D:\repos\StudentSystem2\StudentSystem2\obj\Debug\StudentSystem2.pdb
